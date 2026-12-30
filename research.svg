@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Abhinav Krishna Diddigam — ML systems and AI safety</title>
+<desc id="desc">Animated signals move through a schematic of model execution, evaluation and abstention. Decorative illustration, not a live benchmark.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#25303d" stroke-width=".5"/></pattern><linearGradient id="bg"><stop stop-color="#101923"/><stop offset="1" stop-color="#070c13"/></linearGradient></defs>
+<style>.signal{stroke-dasharray:9 110;animation:flow 5s linear infinite}.pulse{animation:pulse 4s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-238}}@keyframes pulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.signal,.pulse{animation:none}}</style>
+<rect width="1200" height="420" rx="16" fill="url(#bg)"/><rect width="1200" height="420" rx="16" fill="url(#grid)"/>
+<path d="M44 42H1156" stroke="#34414e"/><circle cx="48" cy="23" r="4" fill="#5ee4ba"/><text x="64" y="28" fill="#a1b6c7" font-family="monospace" font-size="12" letter-spacing="3">ABHIGIT27 / RESEARCH + ENGINEERING</text>
+<g font-family="Arial,sans-serif"><text x="48" y="120" fill="#edf4f8" font-size="52" font-weight="700">Abhinav Krishna</text><text x="48" y="177" fill="#edf4f8" font-size="52" font-weight="700">Diddigam.</text><text x="50" y="226" fill="#5ee4ba" font-size="19">Inference systems. Reliable models.</text><text x="50" y="260" fill="#9aaebf" font-size="16">AI safety / interpretability / evaluation</text></g>
+<g fill="none" stroke="#354958" stroke-width="2"><path d="M680 135H745M860 135H933M990 165V240H860M745 270H690V165"/><rect x="628" y="105" width="105" height="60" rx="7"/><rect x="745" y="105" width="115" height="60" rx="7"/><rect x="933" y="105" width="115" height="60" rx="7"/><rect x="745" y="240" width="115" height="60" rx="7"/><path d="M860 270H1060"/></g>
+<g fill="none" stroke="#5ee4ba" stroke-width="3" class="signal"><path d="M680 135H990V240H802V270H1060"/></g>
+<g fill="#c5d4df" font-family="monospace" font-size="13" text-anchor="middle"><text x="680" y="140">TOKENS</text><text x="802" y="140">EXECUTE</text><text x="990" y="140">EVALUATE</text><text x="802" y="275">CALIBRATE</text></g>
+<circle class="pulse" cx="1068" cy="270" r="7" fill="#e7b96b"/><text x="947" y="302" fill="#e7b96b" font-family="monospace" font-size="11">ANSWER / ABSTAIN</text>
+<path d="M48 337H1152" stroke="#34414e"/><g fill="#a1b6c7" font-family="monospace" font-size="13"><text x="48" y="375">BIT MESRA · COMPUTER SCIENCE</text><text x="695" y="375">PYTORCH / C++ / TRITON</text></g>
+</svg>
