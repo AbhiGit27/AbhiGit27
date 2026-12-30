@@ -1,44 +1,28 @@
 <div align="center">
-
-# 🟨 ABHIGIT27
-
-### `PLAYER 01` &nbsp; • &nbsp; `BUILDING IN PUBLIC` &nbsp; • &nbsp; `INSERT CURIOSITY`
-
-🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦
-
-🟨 &nbsp; · &nbsp; · &nbsp; · &nbsp; · &nbsp; · &nbsp; · &nbsp; 👻 &nbsp; · &nbsp; · &nbsp; · &nbsp; 🍒
-
-**Making machine learning easier to see, explore, and use.**
-
-`AI agents` &nbsp; / &nbsp; `ML visualization` &nbsp; / &nbsp; `learning tools`
-
-🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦 🟦
-
+  <img src="https://raw.githubusercontent.com/AbhiGit27/AbhiGit27/main/assets/arcade.svg" alt="AbhiGit27 — ML systems, applied AI and open source, in a pixel arcade maze" width="100%" />
 </div>
 
-## 🕹️ SELECT A LEVEL
+<br />
 
-| Level | Project | The mission |
-| :---: | :--- | :--- |
-| `01` | [**InsightPilot**](https://github.com/AbhiGit27/insightpilot) | Turn CSVs into investigations: Gemini plans the next move while Python tools do the analysis. |
-| `02` | [**MLViz**](https://github.com/AbhiGit27/MLViz) | Make ML less of a black box with interactive datasets, decision boundaries, and training visualizations. |
-| `03` | [**BITlearn**](https://github.com/AbhiGit27/BITLEARN) | Explore CS subjects with a textbook-grounded RAG assistant, page references, and explanations at different levels. |
-| `04` | [**Cache Simulator**](https://github.com/AbhiGit27/Cache-Simulator) | Compare LRU and FIFO caching strategies through hit analytics. |
+I build tools at the intersection of machine learning, systems, and education.
 
-## 👾 CO-OP MODE
+### Selected work
 
-**[Maia-3: cleaner UCI startup output](https://github.com/CSSLab/maia3/pull/27)** — an open pull request that makes model-loading diagnostics opt-in to help Windows chess GUIs handle the engine’s UCI output. Includes documentation and tests.
+<table>
+<tr>
+<td width="50%"><strong><a href="https://github.com/AbhiGit27/insightpilot">InsightPilot ↗</a></strong><br /><sub>AI-assisted data investigations. Gemini plans; deterministic Python tools analyze and report.</sub></td>
+<td width="50%"><strong><a href="https://github.com/AbhiGit27/MLViz">MLViz ↗</a></strong><br /><sub>Interactive visualizations for ML models, training dynamics, and decision boundaries.</sub></td>
+</tr>
+<tr>
+<td width="50%"><strong><a href="https://github.com/AbhiGit27/BITLEARN">BITlearn ↗</a></strong><br /><sub>A textbook-grounded RAG assistant for studying computer science.</sub></td>
+<td width="50%"><strong><a href="https://github.com/AbhiGit27/Cache-Simulator">Cache Simulator ↗</a></strong><br /><sub>Explore and compare LRU and FIFO cache behavior.</sub></td>
+</tr>
+</table>
 
-## ⚡ POWER-UPS
+### Open source
 
-`Python` &nbsp; `JavaScript` &nbsp; `C++` &nbsp; `React` &nbsp; `FastAPI` &nbsp; `Streamlit` &nbsp; `NumPy` &nbsp; `scikit-learn` &nbsp; `Gemini` &nbsp; `RAG`
+[**Maia-3**](https://github.com/CSSLab/maia3/pull/27) · Proposed cleaner UCI startup output for Windows chess GUIs, with tests and documentation.
 
----
+### Stack
 
-<div align="center">
-
-**🟨 &nbsp; WAKA WAKA. BUILD. LEARN. REPEAT. &nbsp; 👻**
-
-<sub>Thanks for stopping by the arcade.</sub>
-
-</div>
+`Python` · `C++` · `JavaScript` · `React` · `FastAPI` · `Streamlit` · `NumPy` · `scikit-learn` · `RAG`
